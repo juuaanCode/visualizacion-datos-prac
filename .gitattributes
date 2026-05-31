@@ -1,0 +1,2 @@
+datos/survey_results_public_combined.csv filter=lfs diff=lfs merge=lfs -text
+datos/stack-overflow-developer-survey-*/survey_results_public.csv filter=lfs diff=lfs merge=lfs -text

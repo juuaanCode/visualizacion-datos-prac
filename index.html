@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Evolución del trabajo de desarrollador/a de software (2020-2025)</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Narrativa interactiva basada en encuestas de Stack Overflow. -->
+  <div class="page">
+    <header class="hero" id="top">
+      <p class="eyebrow">Práctica de Visualización de Datos</p>
+      <h1>Evolución de la profesión de desarrollador/a de software (2020-2025)</h1>
+      <p class="lede">
+        Historia interactiva basada en las encuestas de desarrolladores de Stack Overflow (424.980 respuestas).
+        Enfocada en la adopción tecnológica, transformación del trabajo e impacto de la IA. Fuente: Stack Overflow Annual Developer Survey,
+        <a href="https://survey.stackoverflow.co">https://survey.stackoverflow.co</a>
+      </p>
+    </header>
+
+    <main class="story">
+      <section class="scene" id="scene-1" data-scene data-scene-label="Tecnologías">
+        <div class="scene-head">
+          <div>
+            <h2>¿Qué tecnologías ganan y cuáles se estancan?</h2>
+          </div>
+        </div>
+        <div class="scene-body">
+          <div class="scene-copy">
+            <p>
+              Compara la evolución de uso declarado por año.  Se puede cambiar la familia (lenguajes, bases de datos o frameworks)
+              y destacar una tecnología concreta para seguir su trayectoria.
+            </p>
+          </div>
+          <div class="viz-card">
+            <div class="controls">
+              <label>
+                Familia
+                <select id="tech-family-select"></select>
+              </label>
+              <label>
+                Destacar
+                <select id="tech-highlight-select"></select>
+              </label>
+            </div>
+            <svg id="tech-chart" role="img" aria-label="Gráfico de líneas de tecnologías por año"></svg>
+            <p id="tech-summary" class="chart-summary"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="scene" id="scene-2" data-scene data-scene-label="Trabajo e IA">
+        <div class="scene-head">
+          <div>
+            <h2>¿Cómo cambia la forma de trabajar y la relación con la IA?</h2>
+          </div>
+        </div>
+        <div class="scene-body">
+          <div class="scene-copy">
+            <p>
+              Cambia la métrica para revisar: modalidad de trabajo (desde 2022), adopción de IA (desde 2023)
+              o sentimiento hacia la IA (desde 2023).
+            </p>
+          </div>
+          <div class="viz-card">
+            <div class="controls">
+              <label>
+                Métrica
+                <select id="work-ai-metric-select">
+                  <option value="remote">Modalidad de trabajo</option>
+                  <option value="aiUsage">Adopción de IA</option>
+                  <option value="aiSentiment">Sentimiento hacia IA</option>
+                </select>
+              </label>
+            </div>
+            <svg id="work-ai-chart" role="img" aria-label="Barras apiladas sobre trabajo e IA por año"></svg>
+            <p id="work-ai-summary" class="chart-summary"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="scene" id="scene-3" data-scene data-scene-label="Edad y experiencia">
+        <div class="scene-head">
+          <div>
+            <h2>¿Cómo evolucionan edad, experiencia y adopción de IA por nivel?</h2>
+          </div>
+        </div>
+        <div class="scene-body">
+          <div class="scene-copy">
+            <p>
+              Explora si hay rejuvenecimiento o maduración del colectivo y cómo cambia el uso de IA según el nivel de experiencia.
+            </p>
+            <div class="reflection-box">
+              <div class="reflection-title">Reflexión</div>
+              <p>
+                El repunte del grupo con más de 15 años de experiencia profesional en 2025 puede deberse a que los perfiles más jóvenes y menos experimentados
+                adoptaron más rápido la IA y redujeron su presencia en Stack Overflow.
+              </p>
+            </div>
+          </div>
+          <div class="viz-card">
+            <div class="controls">
+              <label>
+                Métrica
+                <select id="career-metric-select">
+                  <option value="age">Distribución por edad</option>
+                  <option value="experience">Distribución por experiencia profesional</option>
+                  <option value="aiExperience">Uso de IA por experiencia (2023-2025)</option>
+                </select>
+              </label>
+            </div>
+            <svg id="career-chart" role="img" aria-label="Evolución de edad, experiencia y uso de IA por experiencia"></svg>
+            <p id="career-summary" class="chart-summary"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="scene" id="scene-4" data-scene data-scene-label="Compensación">
+        <div class="scene-head">
+          <div>
+            <h2>¿Cómo se relacionan experiencia y compensación?</h2>
+          </div>
+        </div>
+        <div class="scene-body">
+          <div class="scene-copy">
+            <p>
+              Se muestra la mediana salarial en dólares estadounidenses por tramo de experiencia.
+              <br>
+              Las barras verticales indican rango intercuartílico (P25-P75).
+              Se pueden comparar los países con más muestras y ajustar la escala.
+            </p>
+          </div>
+          <div class="viz-card">
+            <div class="controls">
+              <label>
+                País
+                <select id="salary-country-select"></select>
+              </label>
+              <label>
+                Escala del eje Y
+                <select id="salary-scale-select">
+                  <option value="linear">Lineal</option>
+                  <option value="log">Logarítmica</option>
+                </select>
+              </label>
+            </div>
+            <svg id="salary-chart" role="img" aria-label="Líneas de salario por experiencia y año"></svg>
+            <p id="salary-summary" class="chart-summary"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="notes scene" id="scene-5" data-scene data-scene-label="Cambio de usuarios">
+        <div class="scene-head">
+          <div>
+            <h2>¿Cómo interpretar el cambio en la comunidad?</h2>
+          </div>
+        </div>
+        <div class="scene-body">
+          <div class="scene-copy">
+            <p>
+              La profesión está evolucionando rápidamente, y los datos reflejan tanto cambios reales como transformaciones en la base de usuarios de Stack Overflow.
+              Más IA, más remoto, más experiencia... pero también menos usuarios. Es importante interpretar los resultados considerando ambos aspectos porque Stack Overflow es un foro que ha perdido muchos usuarios en los últimos años por la IA.
+            </p>
+            <p>
+              De los usuarios que quedan, el sentimiento hacia la IA es cada vez más negativo aunque su uso se ha generalizado.
+            </p>
+            <p class="lead">Algunos KPIs interesantes:</p>
+            <div id="insight-cards" class="insight-cards" aria-live="polite"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <nav class="scene-carousel-nav" aria-label="Navegación de escenas" id="sceneNav">
+    <div class="scene-carousel-row">
+      <button id="prevScene" type="button" aria-label="Escena anterior">
+        <span>←</span>
+      </button>
+      <div class="scene-carousel-pages" id="pageButtons" aria-label="Escenas"></div>
+      <button id="nextScene" type="button" aria-label="Escena siguiente">
+        <span>→</span>
+      </button>
+    </div>
+  </nav>
+
+  <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+  <script src="visualization-data.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

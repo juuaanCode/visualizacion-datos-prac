@@ -1,0 +1,290 @@
+Column,2020,2021,2022,2023,2024,2025
+AIAcc,no,no,no,yes,yes,yes
+AIAgentChallengesNeutral,no,no,no,no,no,yes
+AIAgentChallengesSomewhat agree,no,no,no,no,no,yes
+AIAgentChallengesSomewhat disagree,no,no,no,no,no,yes
+AIAgentChallengesStrongly agree,no,no,no,no,no,yes
+AIAgentChallengesStrongly disagree,no,no,no,no,no,yes
+AIAgentChange,no,no,no,no,no,yes
+AIAgentExtWrite,no,no,no,no,no,yes
+AIAgentExternal,no,no,no,no,no,yes
+AIAgentImpactNeutral,no,no,no,no,no,yes
+AIAgentImpactSomewhat agree,no,no,no,no,no,yes
+AIAgentImpactSomewhat disagree,no,no,no,no,no,yes
+AIAgentImpactStrongly agree,no,no,no,no,no,yes
+AIAgentImpactStrongly disagree,no,no,no,no,no,yes
+AIAgentKnowWrite,no,no,no,no,no,yes
+AIAgentKnowledge,no,no,no,no,no,yes
+AIAgentObsWrite,no,no,no,no,no,yes
+AIAgentObserveSecure,no,no,no,no,no,yes
+AIAgentOrchWrite,no,no,no,no,no,yes
+AIAgentOrchestration,no,no,no,no,no,yes
+AIAgent_Uses,no,no,no,no,no,yes
+AIAgents,no,no,no,no,no,yes
+AIBen,no,no,no,yes,yes,no
+AIChallenges,no,no,no,no,yes,no
+AIComplex,no,no,no,no,yes,yes
+AIDevHaveWorkedWith,no,no,no,yes,no,no
+AIDevWantToWorkWith,no,no,no,yes,no,no
+AIEthics,no,no,no,no,yes,no
+AIExplain,no,no,no,no,no,yes
+AIFrustration,no,no,no,no,no,yes
+AIHuman,no,no,no,no,no,yes
+AILearnHow,no,no,no,no,no,yes
+AIModelsAdmired,no,no,no,no,no,yes
+AIModelsChoice,no,no,no,no,no,yes
+AIModelsHaveEntry,no,no,no,no,no,yes
+AIModelsHaveWorkedWith,no,no,no,no,no,yes
+AIModelsWantEntry,no,no,no,no,no,yes
+AIModelsWantToWorkWith,no,no,no,no,no,yes
+AINextLess integrated,no,no,no,no,yes,no
+AINextMore integrated,no,no,no,no,yes,no
+AINextMuch less integrated,no,no,no,no,yes,no
+AINextMuch more integrated,no,no,no,no,yes,no
+AINextNeither different nor similar,no,no,no,yes,no,no
+AINextNo change,no,no,no,no,yes,no
+AINextSomewhat different,no,no,no,yes,no,no
+AINextSomewhat similar,no,no,no,yes,no,no
+AINextVery different,no,no,no,yes,no,no
+AINextVery similar,no,no,no,yes,no,no
+AIOpen,no,no,no,no,no,yes
+AISearchDevAdmired,no,no,no,no,yes,no
+AISearchDevHaveWorkedWith,no,no,no,no,yes,no
+AISearchDevWantToWorkWith,no,no,no,no,yes,no
+AISearchHaveWorkedWith,no,no,no,yes,no,no
+AISearchWantToWorkWith,no,no,no,yes,no,no
+AISelect,no,no,no,yes,yes,yes
+AISent,no,no,no,yes,yes,yes
+AIThreat,no,no,no,no,yes,yes
+AIToolCurrently Using,no,no,no,yes,yes,no
+AIToolCurrently mostly AI,no,no,no,no,no,yes
+AIToolCurrently partially AI,no,no,no,no,no,yes
+AIToolDon't plan to use AI for this task,no,no,no,no,no,yes
+AIToolInterested in Using,no,no,no,yes,yes,no
+AIToolNot interested in Using,no,no,no,yes,yes,no
+AIToolPlan to mostly use AI,no,no,no,no,no,yes
+AIToolPlan to partially use AI,no,no,no,no,no,yes
+Accessibility,no,yes,yes,no,no,no
+Age,yes,yes,yes,yes,yes,yes
+Age1stCode,yes,yes,no,no,no,no
+AgentUsesGeneral,no,no,no,no,no,yes
+Blockchain,no,no,yes,no,no,no
+BuildvsBuy,no,no,no,no,yes,no
+BuyNewTool,no,no,yes,yes,yes,no
+Check,no,no,no,no,yes,no
+CodingActivities,no,no,yes,yes,yes,no
+CommPlatformAdmired,no,no,no,no,no,yes
+CommPlatformHaveEntr,no,no,no,no,no,yes
+CommPlatformHaveWorkedWith,no,no,no,no,no,yes
+CommPlatformWantEntr,no,no,no,no,no,yes
+CommPlatformWantToWorkWith,no,no,no,no,no,yes
+CompFreq,yes,yes,yes,no,no,no
+CompTotal,yes,yes,yes,yes,yes,yes
+ConvertedComp,yes,no,no,no,no,no
+ConvertedCompYearly,no,yes,yes,yes,yes,yes
+Country,yes,yes,yes,yes,yes,yes
+Currency,no,yes,yes,yes,yes,yes
+CurrencyDesc,yes,no,no,no,no,no
+CurrencySymbol,yes,no,no,no,no,no
+DatabaseAdmired,no,no,no,no,yes,yes
+DatabaseChoice,no,no,no,no,no,yes
+DatabaseHaveEntry,no,no,no,no,no,yes
+DatabaseHaveWorkedWith,yes,yes,yes,yes,yes,yes
+DatabaseWantEntry,no,no,no,no,no,yes
+DatabaseWantToWorkWith,yes,yes,yes,yes,yes,yes
+DevEnvHaveEntry,no,no,no,no,no,yes
+DevEnvWantEntry,no,no,no,no,no,yes
+DevEnvsAdmired,no,no,no,no,no,yes
+DevEnvsChoice,no,no,no,no,no,yes
+DevEnvsHaveWorkedWith,no,no,no,no,no,yes
+DevEnvsWantToWorkWith,no,no,no,no,no,yes
+DevType,yes,yes,yes,yes,yes,yes
+EdLevel,yes,yes,yes,yes,yes,yes
+EmbeddedAdmired,no,no,no,no,yes,no
+EmbeddedHaveWorkedWith,no,no,no,no,yes,no
+EmbeddedWantToWorkWith,no,no,no,no,yes,no
+Employment,yes,yes,yes,yes,yes,yes
+EmploymentAddl,no,no,no,no,no,yes
+Ethnicity,yes,yes,yes,no,no,no
+Frequency_1,no,no,yes,yes,yes,no
+Frequency_2,no,no,yes,yes,yes,no
+Frequency_3,no,no,yes,yes,yes,no
+Frustration,no,no,no,no,yes,no
+Gender,yes,yes,yes,no,no,no
+Hobbyist,yes,no,no,no,no,no
+ICorPM,no,no,yes,yes,yes,yes
+Industry,no,no,no,yes,yes,yes
+JobFactors,yes,no,no,no,no,no
+JobSat,yes,no,no,no,yes,yes
+JobSatPoints_1,no,no,no,no,yes,yes
+JobSatPoints_10,no,no,no,no,yes,yes
+JobSatPoints_11,no,no,no,no,yes,yes
+JobSatPoints_13,no,no,no,no,no,yes
+JobSatPoints_14,no,no,no,no,no,yes
+JobSatPoints_15,no,no,no,no,no,yes
+JobSatPoints_15_TEXT,no,no,no,no,no,yes
+JobSatPoints_16,no,no,no,no,no,yes
+JobSatPoints_2,no,no,no,no,no,yes
+JobSatPoints_3,no,no,no,no,no,yes
+JobSatPoints_4,no,no,no,no,yes,yes
+JobSatPoints_5,no,no,no,no,yes,yes
+JobSatPoints_6,no,no,no,no,yes,yes
+JobSatPoints_7,no,no,no,no,yes,yes
+JobSatPoints_8,no,no,no,no,yes,yes
+JobSatPoints_9,no,no,no,no,yes,yes
+JobSeek,yes,no,no,no,no,no
+Knowledge_1,no,no,yes,yes,yes,no
+Knowledge_2,no,no,yes,yes,yes,no
+Knowledge_3,no,no,yes,yes,yes,no
+Knowledge_4,no,no,yes,yes,yes,no
+Knowledge_5,no,no,yes,yes,yes,no
+Knowledge_6,no,no,yes,yes,yes,no
+Knowledge_7,no,no,yes,yes,yes,no
+Knowledge_8,no,no,no,yes,yes,no
+Knowledge_9,no,no,no,no,yes,no
+LanguageAdmired,no,no,no,no,yes,yes
+LanguageChoice,no,no,no,no,no,yes
+LanguageHaveWorkedWith,yes,yes,yes,yes,yes,yes
+LanguageWantToWorkWith,yes,yes,yes,yes,yes,yes
+LanguagesHaveEntry,no,no,no,no,no,yes
+LanguagesWantEntry,no,no,no,no,no,yes
+LearnCode,no,yes,yes,yes,yes,yes
+LearnCodeAI,no,no,no,no,no,yes
+LearnCodeChoose,no,no,no,no,no,yes
+LearnCodeCoursesCert,no,no,yes,yes,no,no
+LearnCodeOnline,no,no,yes,yes,yes,no
+MainBranch,yes,yes,yes,yes,yes,yes
+MentalHealth,no,yes,yes,no,no,no
+MiscTechAdmired,no,no,no,no,yes,no
+MiscTechHaveWorkedWith,yes,yes,yes,yes,yes,no
+MiscTechWantToWorkWith,yes,yes,yes,yes,yes,no
+NEWCollabToolsAdmired,no,no,no,no,yes,no
+NEWCollabToolsHaveWorkedWith,yes,yes,yes,yes,yes,no
+NEWCollabToolsWantToWorkWith,yes,yes,yes,yes,yes,no
+NEWDevOps,yes,no,no,no,no,no
+NEWDevOpsImpt,yes,no,no,no,no,no
+NEWEdImpt,yes,no,no,no,no,no
+NEWJobHunt,yes,no,no,no,no,no
+NEWJobHuntResearch,yes,no,no,no,no,no
+NEWLearn,yes,no,no,no,no,no
+NEWOffTopic,yes,no,no,no,no,no
+NEWOnboardGood,yes,no,no,no,no,no
+NEWOtherComms,yes,yes,no,no,no,no
+NEWOvertime,yes,no,no,no,no,no
+NEWPurchaseResearch,yes,no,no,no,no,no
+NEWPurpleLink,yes,no,no,no,no,no
+NEWSOSites,yes,yes,yes,yes,yes,no
+NEWStuck,yes,yes,no,no,no,no
+NewRole,no,no,no,no,no,yes
+OfficeStackAsyncAdmired,no,no,no,no,yes,yes
+OfficeStackAsyncHaveWorkedWith,no,no,yes,yes,yes,yes
+OfficeStackAsyncWantToWorkWith,no,no,yes,yes,yes,yes
+OfficeStackHaveEntry,no,no,no,no,no,yes
+OfficeStackSyncAdmired,no,no,no,no,yes,no
+OfficeStackSyncHaveWorkedWith,no,no,yes,yes,yes,no
+OfficeStackSyncWantToWorkWith,no,no,yes,yes,yes,no
+OfficeStackWantEntry,no,no,no,no,no,yes
+Onboarding,no,no,yes,no,no,no
+OpSys,yes,yes,no,no,no,no
+OpSysPersonal use,no,no,yes,yes,yes,yes
+OpSysProfessional use,no,no,yes,yes,yes,yes
+OrgSize,yes,yes,yes,yes,yes,yes
+PlatformAdmired,no,no,no,no,yes,yes
+PlatformChoice,no,no,no,no,no,yes
+PlatformHaveEntry,no,no,no,no,no,yes
+PlatformHaveWorkedWith,yes,yes,yes,yes,yes,yes
+PlatformWantEntry,no,no,no,no,no,yes
+PlatformWantToWorkWith,yes,yes,yes,yes,yes,yes
+ProfessionalCloud,no,no,no,no,yes,no
+ProfessionalQuestion,no,no,no,no,yes,no
+ProfessionalTech,no,no,yes,yes,yes,no
+PurchaseInfluence,no,no,yes,yes,yes,yes
+PurchaseWhat,yes,no,no,no,no,no
+Q120,no,no,no,yes,no,no
+RemoteWork,no,no,yes,yes,yes,yes
+Respondent,yes,no,no,no,no,no
+ResponseId,no,yes,yes,yes,yes,yes
+SOAI,no,no,no,yes,no,no
+SOAccount,yes,yes,yes,yes,yes,yes
+SOComm,yes,yes,yes,yes,yes,yes
+SODuration,no,no,no,no,no,yes
+SOFriction,no,no,no,no,no,yes
+SOHow,no,no,no,no,yes,no
+SOPartFreq,yes,yes,yes,yes,yes,yes
+SOTagsAdmired,no,no,no,no,no,yes
+SOTagsHaveEntry,no,no,no,no,no,yes
+SOTagsHaveWorkedWith,no,no,no,no,no,yes
+SOTagsWant Entry,no,no,no,no,no,yes
+SOTagsWantToWorkWith,no,no,no,no,no,yes
+SOVisitFreq,yes,yes,yes,yes,yes,yes
+SO_Actions_1,no,no,no,no,no,yes
+SO_Actions_10,no,no,no,no,no,yes
+SO_Actions_15,no,no,no,no,no,yes
+SO_Actions_15_TEXT,no,no,no,no,no,yes
+SO_Actions_16,no,no,no,no,no,yes
+SO_Actions_3,no,no,no,no,no,yes
+SO_Actions_4,no,no,no,no,no,yes
+SO_Actions_5,no,no,no,no,no,yes
+SO_Actions_6,no,no,no,no,no,yes
+SO_Actions_7,no,no,no,no,no,yes
+SO_Actions_9,no,no,no,no,no,yes
+SO_Dev_Content,no,no,no,no,no,yes
+Sexuality,yes,yes,yes,no,no,no
+SurveyEase,yes,yes,yes,yes,yes,no
+SurveyLength,yes,yes,yes,yes,yes,no
+TBranch,no,no,yes,yes,yes,no
+TechDoc,no,no,no,no,yes,no
+TechEndorse,no,no,no,no,yes,no
+TechEndorseIntro,no,no,no,no,no,yes
+TechEndorse_1,no,no,no,no,no,yes
+TechEndorse_13,no,no,no,no,no,yes
+TechEndorse_13_TEXT,no,no,no,no,no,yes
+TechEndorse_2,no,no,no,no,no,yes
+TechEndorse_3,no,no,no,no,no,yes
+TechEndorse_4,no,no,no,no,no,yes
+TechEndorse_5,no,no,no,no,no,yes
+TechEndorse_6,no,no,no,no,no,yes
+TechEndorse_7,no,no,no,no,no,yes
+TechEndorse_8,no,no,no,no,no,yes
+TechEndorse_9,no,no,no,no,no,yes
+TechList,no,no,no,yes,no,no
+TechOppose_1,no,no,no,no,no,yes
+TechOppose_11,no,no,no,no,no,yes
+TechOppose_13,no,no,no,no,no,yes
+TechOppose_15,no,no,no,no,no,yes
+TechOppose_15_TEXT,no,no,no,no,no,yes
+TechOppose_16,no,no,no,no,no,yes
+TechOppose_2,no,no,no,no,no,yes
+TechOppose_3,no,no,no,no,no,yes
+TechOppose_5,no,no,no,no,no,yes
+TechOppose_7,no,no,no,no,no,yes
+TechOppose_9,no,no,no,no,no,yes
+TimeAnswering,no,no,yes,yes,yes,no
+TimeSearching,no,no,yes,yes,yes,no
+ToolCountPersonal,no,no,no,no,no,yes
+ToolCountWork,no,no,no,no,no,yes
+ToolsTechAdmired,no,no,no,no,yes,no
+ToolsTechHaveWorkedWith,no,yes,yes,yes,yes,no
+ToolsTechWantToWorkWith,no,yes,yes,yes,yes,no
+Trans,yes,yes,yes,no,no,no
+TrueFalse_1,no,no,yes,no,no,no
+TrueFalse_2,no,no,yes,no,no,no
+TrueFalse_3,no,no,yes,no,no,no
+UK_Country,no,yes,no,no,no,no
+US_State,no,yes,no,no,no,no
+UndergradMajor,yes,no,no,no,no,no
+VCHostingPersonal use,no,no,yes,no,no,no
+VCHostingProfessional use,no,no,yes,no,no,no
+VCInteraction,no,no,yes,no,no,no
+VersionControlSystem,no,no,yes,no,no,no
+WebframeAdmired,no,no,no,no,yes,yes
+WebframeChoice,no,no,no,no,no,yes
+WebframeHaveEntry,no,no,no,no,no,yes
+WebframeHaveWorkedWith,yes,yes,yes,yes,yes,yes
+WebframeWantEntry,no,no,no,no,no,yes
+WebframeWantToWorkWith,yes,yes,yes,yes,yes,yes
+WelcomeChange,yes,no,no,no,no,no
+WorkExp,no,no,yes,yes,yes,yes
+WorkWeekHrs,yes,no,no,no,no,no
+YearsCode,yes,yes,yes,yes,yes,yes
+YearsCodePro,yes,yes,yes,yes,yes,no
